@@ -16,10 +16,28 @@ This project is focused on dissecting Earnings Per Share (EPS) of publicly trade
 ## Usage
 
 1. Clone this repository to your local machine.
-2. Set up your environment and install the necessary dependencies.
+2. Create a virtual environment and install dependencies (use **Python 3.10+**, e.g. `python3.11`):
+
+   ```bash
+   cd stocks
+   python3 -m venv .venv
+   source .venv/bin/activate   # Windows: .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
+   Optionally register the environment for Jupyter:
+
+   ```bash
+   python -m ipykernel install --user --name=stocks --display-name="Python (stocks)"
+   ```
+
+   Then choose that kernel when opening `Stock_Market_EPS.ipynb`.
+
 3. Run the data pipeline to collect financial data.
 4. Analyze the collected data to gain insights into EPS trends.
 5. Explore the results to make informed investment decisions.
+
+Set `ALPHA_VANTAGE_API_KEY` in your environment before running the notebook, copy `.env.example` to `.env` and add your key (loaded automatically by `configure_notebook()`), or enter the key when prompted.
 
 ## Data Sources
 
